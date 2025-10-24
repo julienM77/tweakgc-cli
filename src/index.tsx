@@ -75,7 +75,7 @@ const main = async () => {
       console.log(`Version: ${startupCheckInfo.instInfo.version}`);
       console.log(
         chalk.yellowBright(
-          '⚠️ This patcher has been tested and verified to work in version 0.0.338 of the GitHub Copilot CLI, it may break eventually for newer versions! ⚠️'
+          '⚠️ This patcher has been tested and verified to work in version 0.0.350 of the GitHub Copilot CLI, it may break eventually for newer versions! ⚠️'
         )
       );
 
@@ -128,11 +128,10 @@ to our search list and release an update today!  And in the meantime, you can ge
 by manually specifying that location in ${CONFIG_FILE} with the "installationDir" property:
 
 {
-  "installationDir": "${
-    process.platform == 'win32'
-      ? 'C:\\\\absolute\\\\path\\\\to\\\\node_modules\\\\@github\\\\claude-code'
-      : '/absolute/path/to/node_modules/@github/copilot'
-  }"
+  "installationDir": "${process.platform == 'win32'
+        ? 'C:\\\\absolute\\\\path\\\\to\\\\node_modules\\\\@github\\\\claude-code'
+        : '/absolute/path/to/node_modules/@github/copilot'
+      }"
 }
 
 Notes:
